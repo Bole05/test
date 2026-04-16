@@ -7,7 +7,7 @@ int main() {
     // Inicialización de la ventana
     const int screenWidth = 800;
     const int screenHeight = 600;
-    InitWindow(screenWidth, screenHeight, "Mi Juego - Menú Principal");
+    InitWindow(screenWidth, screenHeight, "Mi Juego - Men?Principal");
 
     // Estado inicial
     GameScreen currentScreen = MENU;
@@ -39,7 +39,7 @@ int main() {
             }
         }
         else {
-            // Si no estamos en el menú, podemos volver pulsando la tecla ESC
+            // Si no estamos en el men? podemos volver pulsando la tecla ESC
             if (IsKeyPressed(KEY_ESCAPE)) currentScreen = MENU;
         }
 
@@ -48,7 +48,7 @@ int main() {
         ClearBackground(RAYWHITE);
 
         if (currentScreen == MENU) {
-            DrawText("MENÚ PRINCIPAL", 250, 100, 40, DARKGRAY);
+            DrawText("MEN?PRINCIPAL", 250, 100, 40, DARKGRAY);
 
             // Dibujar botón Jugar
             Color colJugar = CheckCollisionPointRec(mousePoint, btnJugar) ? GRAY : LIGHTGRAY;
@@ -68,13 +68,13 @@ int main() {
         }
         else if (currentScreen == JUGAR) {
             DrawText("¡ESTÁS JUGANDO!", 200, 250, 30, MAROON);
-            DrawText("Presiona ESC para volver al menú", 200, 350, 20, DARKGRAY);
+            DrawText("Presiona ESC para volver al men?, 200, 350, 20, DARKGRAY", 200, 250, 30, MAROON);
 
         }
         else if (currentScreen == OPCIONES) {
             DrawText("PANTALLA DE OPCIONES", 200, 250, 30, DARKBLUE);
-            DrawText("Presiona ESC para volver al menú", 200, 350, 20, DARKGRAY);
-        }
+            DrawText("Presiona ESC para volver al men?, 200, 350, 20, DARKGRAY", 200, 250, 30, MAROON);
+        }er`0jho8iewprfhj0w9erfhwpe9orfhwepohfwepohf
 
         EndDrawing();
     }
