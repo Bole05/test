@@ -74,7 +74,7 @@ int main() {
         else if (currentScreen == OPCIONES) {
             DrawText("PANTALLA DE OPCIONES", 200, 250, 30, DARKBLUE);
             DrawText("Presiona ESC para volver al men?, 200, 350, 20, DARKGRAY", 200, 250, 30, MAROON);
-        }er`0jho8iewprfhj0w9erfhwpe9orfhwepohfwepohf
+        }
 
         EndDrawing();
     }
